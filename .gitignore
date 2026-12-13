@@ -1,0 +1,23 @@
+# Files LaTeX makes while compiling. They are rebuilt every time.
+/build/
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+# A PDF compiled next to main.tex. PDFs in figures/ are kept.
+/*.pdf
+.DS_Store
+__pycache__/
+# RPI's seal belongs to RPI; keep it out of shared repositories. In a private
+# repository you may delete this line to keep the seal with your project.
+/assets/rpi-seal.*

@@ -1,0 +1,47 @@
+% !TEX root = main.tex
+% preamble.tex: your references file and extra packages. You can leave it as
+% it is until you need something extra.
+
+% ---- References ----
+% The citation style is a setting in metadata.tex (citation-style). Add more
+% .bib files with more \addbibresource lines.
+\addbibresource{references.bib}
+% OGE requires an access date for every URL: add urldate to each entry with
+% a url (guide: Citations, "Web sources need an access date").
+% To change the reference-list title (default REFERENCES):
+% \renewcommand{\referencesname}{References}
+
+% ---- Your packages ----
+% Add packages below this line. Leave margins and line spacing to the class.
+
+
+% ---- Optional extras, tested with this class ----
+% Remove the % from the lines of a group to use it; the guide (Going further,
+% "Recipes for common extras") shows how to use each one.
+%
+% Figures with parts (a), (b):
+% \usepackage[subrefformat=parens]{subcaption}
+%
+% Theorems and proofs:
+% \usepackage{amsthm}
+% \newtheorem{theorem}{Theorem}[chapter]
+% \newtheorem{lemma}[theorem]{Lemma}
+%
+% Algorithms, numbered by chapter, captions like figure captions:
+% \usepackage[chapter]{algorithm}
+% \usepackage{algpseudocode}
+% \captionsetup[algorithm]{labelsep=colon,font=bf}
+% \AtBeginEnvironment{algorithm}{\singlespacing}
+%
+% Code listings, single-spaced:
+% \usepackage{listings}
+% \lstset{basicstyle=\small\ttfamily\setstretch{1}}
+% \lstset{breaklines=true,showstringspaces=false}
+% \captionsetup[lstlisting]{font+=singlespacing}
+%
+% A list of symbols or abbreviations:
+% \usepackage{longtable}
+
+% ---- Faster builds while writing ----
+% Compile only the chapter you are working on (front matter still appears):
+% \includeonly{chapters/02-research}

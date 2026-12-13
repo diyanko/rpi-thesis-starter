@@ -1,0 +1,115 @@
+% !TEX root = ../main.tex
+\chapter{RESEARCH AND FINDINGS}
+\label{chap:research}
+% Reusing your own article in this chapter? Add a chapter attribution right
+% here, below \label. It prints single-spaced at the foot of this page, with
+% no number. Wording by the article's status (OGE manual, section 2.8,
+% Table 2.1):
+%   published, presented, or a preprint:
+%     Portions of this chapter have previously appeared as:
+%   accepted, not yet published:
+%     Portions of this chapter are to appear as:
+%   submitted or under review (name the journal or conference):
+%     Portions of this chapter are under review as:
+%     Portions of this chapter have been submitted as:
+% Whole chapter: "This chapter has previously appeared as:", "This chapter is
+% to appear as:", "This chapter is under review as:", or "This chapter has
+% been submitted as:". Then the full citation. To use it, delete the % signs:
+% \chapterattribution{Portions of this chapter have previously appeared as:
+%   \fullcite{your-article-key}.}
+% Co-authored work also needs the Declaration of Co-Contribution. A published
+% paper you wrote alone needs only the attribution (section 2.8.1). If your
+% sole-authored paper is submitted or under review but not yet published, the
+% manual is unclear: check OGE's current checklist or ask OGE.
+Replace this chapter with your analysis, methods, findings, or argument.
+The examples below are teaching examples, not research results.
+Delete any examples you do not need.
+
+\section{A table}
+Table~\ref{tab:example} shows invented data to demonstrate a simple table.
+Put the caption above a table. Use a full caption: the same words appear in the
+list of tables automatically.
+% Write every caption in one style: sentence case ending with a period, as
+% here, or Title Case with or without a final period, the same in all. The
+% compile log warns when some captions end with a period and others do not.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Illustrative values for three example groups.}
+  \label{tab:example}
+  % One letter per column (l, c, r: alignment); & next column, \\ ends a row.
+  % Table too wide for the page? See the guide: Writing basics, "Too wide for the page?".
+  \begin{tabular}{lr}
+    \toprule
+    Group & Example value \\
+    \midrule
+    A & 12 \\
+    B & 18 \\
+    C & 24 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{A figure}
+Figure~\ref{fig:example} shows a sample image that comes with LaTeX. Upload
+your own image to the figures folder (see figures/README.md).
+Put figure captions below the image.
+
+\begin{figure}[htbp]
+  \centering
+  % For your own image: \includegraphics[width=\linewidth]{figures/my-plot}
+  % (the .png, .jpg, or .pdf extension is optional). For a tall image, add
+  % a height limit: [width=\linewidth,height=0.7\textheight,keepaspectratio]
+  \includegraphics[width=0.4\linewidth]{example-image}
+  \caption{A sample image demonstrating the position of a figure caption.}
+  \label{fig:example}
+\end{figure}
+
+\section{A reproduced figure}
+Figure~\ref{fig:reproduced} shows where a permission statement goes when you
+reuse someone else's figure or table. The bracketed text is a placeholder,
+not a real source.
+
+% A reproduced figure or table needs, in its caption: your description, the
+% FULL citation of the original, and a permission or license statement.
+% With permission (add any notice your permission document requires):
+%   Reproduced from [full citation], with permission from [publisher].
+% Creative Commons or open access (state the exact license):
+%   Reproduced from [full citation] under the [CC BY 4.0] license.
+% \fullcite{key} inside \caption{...} prints the full citation for you.
+% A long caption is fine. Never use \caption[short]{long}: the list of
+% figures must match the caption exactly.
+% List your permission files in an appendix; see appendices/.
+\begin{figure}[htbp]
+  \centering
+  \fbox{\parbox[c][1in][c]{0.8\linewidth}{\centering Reproduced figure goes here.}}
+  \caption{An example caption for a reproduced figure. Reproduced from [full
+    citation of the original source], with permission from [publisher].}
+  \label{fig:reproduced}
+\end{figure}
+
+\section{An equation}
+Delete this section if you do not need mathematics. Equation~\ref{eq:example}
+demonstrates an equation with an automatically generated number:
+\begin{equation}
+  y = mx + b.
+  \label{eq:example}
+\end{equation}
+Give every displayed equation a number by using the \verb|equation|
+environment. Only displays within a lemma, algorithm, theorem, or proof may
+be unnumbered. Equation~\ref{eq:multiline} spans two lines and has one centered number:
+\begin{equation}
+  \begin{split}
+    (a + b)^2 &= (a + b)(a + b) \\
+              &= a^2 + 2ab + b^2.
+  \end{split}
+  \label{eq:multiline}
+\end{equation}
+% If a number drops BELOW its equation, the line is too long. Break it with
+% split as above (\\ ends a line, & aligns the lines): the one number then
+% sits across from the middle of the lines (OGE manual, section 2.7). Avoid
+% multline, and align with \notag on all lines but one: they put the number
+% on the last or the chosen line. Use align only when every line gets its own
+% number.
+Use dollar signs for short mathematical expressions inside a sentence, such as
+$x = 2$. Reference labels instead of typing page or equation numbers by hand.
